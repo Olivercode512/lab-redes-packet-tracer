@@ -17,7 +17,6 @@ NAT con overload y 2 ACLs. 3 routers, 2 switches.
 - ACL VENTAS-IN y ACL 10 (SSH solo desde Administración)
 
 ## Pruebas
-| Prueba | Resultado | Captura |
 | Admin → Server-Intranet | Responde | ![](capturas/06a-ping-admin-a-server-ok.png) |
 
 ## Problemas que tuve y cómo los resolví
